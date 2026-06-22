@@ -1,0 +1,26 @@
+* {
+    margin: 0% ;
+    padding: 0% ;
+    box-sizing: border-box;
+}
+
+html , 
+body,
+#root {
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    height :100vh;
+    width:100vw;
+
+    background-image:url(https://raw.githubusercontent.com/ankurdotio/mac-os/75abf6cb6bc54c5c9826e9f009b9c0c2f3ae9d91/public/mac-wallpaper.jpg) ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+body {
+   
+}
